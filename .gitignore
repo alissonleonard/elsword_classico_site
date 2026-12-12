@@ -1,0 +1,11 @@
+# Python
+__pycache__/
+*.pyc
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Arquivos do Claude Code
+/CLAUDE.md
+/.claude/
